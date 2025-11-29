@@ -1,0 +1,47 @@
+{
+  "animateLoading": true,
+  "borderRadius": "0px",
+  "bottomRow": 15,
+  "boxShadow": "none",
+  "defaultImage": "https://assets.appsmith.com/widgets/default.png",
+  "dynamicBindingPathList": [
+    {
+      "key": "image"
+    }
+  ],
+  "dynamicPropertyPathList": [],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "enableDownload": false,
+  "enableRotation": false,
+  "flexVerticalAlignment": "start",
+  "image": "{{Overwatch_ler.data[34].Imagem}}",
+  "imageShape": "RECTANGLE",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "a9od2mohjw",
+  "leftColumn": 1,
+  "maxZoomLevel": 1,
+  "mobileBottomRow": 97,
+  "mobileLeftColumn": 38,
+  "mobileRightColumn": 50,
+  "mobileTopRow": 85,
+  "needsErrorInfo": false,
+  "objectFit": "contain",
+  "onClick": "{{navigateTo('Symmetra', {}, 'SAME_WINDOW');}}",
+  "originalBottomRow": 123,
+  "originalTopRow": 106,
+  "parentColumnSpace": 14.109375,
+  "parentId": "ry4ryevb27",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 63,
+  "topRow": 0,
+  "type": "IMAGE_WIDGET",
+  "version": 1,
+  "widgetId": "g7gihux1a8",
+  "widgetName": "Image1Copy18Copy1"
+}

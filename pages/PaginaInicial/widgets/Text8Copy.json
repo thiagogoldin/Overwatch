@@ -1,0 +1,52 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 93,
+  "dynamicBindingPathList": [
+    {
+      "key": "truncateButtonColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicTriggerPathList": [],
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontSize": "1rem",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "cz3uhphukl",
+  "leftColumn": 38,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 30,
+  "mobileLeftColumn": 17,
+  "mobileRightColumn": 33,
+  "mobileTopRow": 26,
+  "needsErrorInfo": false,
+  "originalBottomRow": 93,
+  "originalTopRow": 71,
+  "overflow": "NONE",
+  "parentColumnSpace": 17.9375,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 60,
+  "shouldTruncate": false,
+  "text": "Overwatch se passa numa Terra futurística, em algum momento da década de 2070. 30 anos antes disso, robôs se viraram contra a humanidade no que ficou conhecido como a Crise Ômnica. Isso eventualmente levou a formação de uma equipe de elite de ataque, que finalmente pôs fim à guerra. Esse equipe foi o início da Overwatch, uma força-tarefa internacional que tentou manter a estabilidade global por duas décadas, até que a corrupção a destruiu. Embora a Overwatch tenha sido dissolvida, novas crises estão se aproximando e o mundo ainda precisa de heróis.",
+  "textAlign": "CENTER",
+  "textColor": "#ffffff",
+  "topRow": 71,
+  "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "1qc9cof1zl",
+  "widgetName": "Text8Copy"
+}
